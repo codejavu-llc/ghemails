@@ -1,6 +1,6 @@
 module github.com/codejavu-llc/ghemails
 
-go 1.26.6
+go 1.26.12
 
 require (
 	github.com/spf13/cobra v1.9.1

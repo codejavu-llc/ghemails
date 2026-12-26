@@ -29,7 +29,7 @@ cd ghemails
 go build -o ghemails .
 ```
 
-Source builds require Go 1.26.6 or newer so the networking and TLS stack includes the current security fixes.
+Source builds require Go 1.26.12 or newer. Use a current security patch of a supported Go release line.
 
 Docker:
 
